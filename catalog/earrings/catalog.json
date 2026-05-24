@@ -1,0 +1,17 @@
+{
+    "images": {
+        "name": "Elegant Drop Earrings",
+        "description": "Beautiful drop earrings with classic design",
+        "price": 799.99
+    },
+    "shopping": {
+        "name": "Designer Earrings",
+        "description": "Stunning designer earrings with unique style",
+        "price": 1499.99
+    },
+    "earring-gold": {
+        "name": "Gold Drop Earrings",
+        "description": "Classic gold drop earrings",
+        "price": 999.99
+    }
+}

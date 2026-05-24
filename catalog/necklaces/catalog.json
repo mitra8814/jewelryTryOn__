@@ -1,0 +1,22 @@
+{
+    "NecklaceT1": {
+        "name": "Elegant Pendant Necklace T1",
+        "description": "Beautiful pendant necklace with elegant design",
+        "price": 899.99,
+        "type": "necklace",
+        "width_mm": 20.0,
+        "height_mm": 15.0,
+        "style": "pendant",
+        "metal": "gold"
+    },
+    "NecklaceT2": {
+        "name": "Statement Pendant Necklace T2",
+        "description": "Bold statement pendant necklace with intricate details",
+        "price": 1299.99,
+        "type": "necklace",
+        "width_mm": 25.0,
+        "height_mm": 20.0,
+        "style": "statement",
+        "metal": "silver"
+    }
+}

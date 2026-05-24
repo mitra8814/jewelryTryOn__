@@ -1,0 +1,12 @@
+{
+    "b1": {
+        "name": "Designer Bracelet",
+        "description": "Elegant designer bracelet with modern style",
+        "price": 1899.99
+    },
+    "b2": {
+        "name": "Classic Gold Bracelet",
+        "description": "Beautiful classic gold bracelet",
+        "price": 2199.99
+    }
+}

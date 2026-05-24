@@ -1,0 +1,57 @@
+{
+    "fendiRing": {
+        "name": "Fendi Designer Ring",
+        "description": "Luxury Fendi designer ring with iconic branding",
+        "price": 2499.99,
+        "type": "ring",
+        "band_width_mm": 10.0,
+        "width_mm": 10.0,
+        "height_mm": 10.0,
+        "style": "designer",
+        "metal": "gold"
+    },
+    "ringT1": {
+        "name": "Elegant Gold Ring",
+        "description": "Beautiful gold ring with intricate design",
+        "price": 1299.99,
+        "type": "ring",
+        "band_width_mm": 2.0,
+        "width_mm": 20.0,
+        "height_mm": 2.0,
+        "style": "minimal",
+        "metal": "gold"
+    },
+    "ringT2": {
+        "name": "Diamond Statement Ring",
+        "description": "Stunning diamond statement ring with brilliant cut",
+        "price": 2499.99,
+        "type": "ring",
+        "band_width_mm": 2.0,
+        "width_mm": 22.0,
+        "height_mm": 2.0,
+        "style": "statement",
+        "metal": "white gold"
+    },
+    "ringT3": {
+        "name": "Silver Gemstone Ring",
+        "description": "Sterling silver ring with precious gemstone",
+        "price": 899.99,
+        "type": "ring",
+        "band_width_mm": 2.5,
+        "width_mm": 18.0,
+        "height_mm": 2.5,
+        "style": "elegant",
+        "metal": "silver"
+    },
+    "ringT4": {
+        "name": "Classic Gold Band",
+        "description": "Elegant 18K gold band ring",
+        "price": 999.99,
+        "type": "ring",
+        "band_width_mm": 2.0,
+        "width_mm": 20.0,
+        "height_mm": 2.0,
+        "style": "classic",
+        "metal": "gold"
+    }
+}

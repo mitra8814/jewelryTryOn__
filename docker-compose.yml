@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  jewelry-tryon:
+    build: .
+    container_name: jewelry-tryon
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./catalog:/app/catalog
+      - ./uploads:/app/uploads
+      - ./output:/app/output
+    environment:
+      - JEWELRY_HOST=0.0.0.0
+      - JEWELRY_PORT=8000
+      - JEWELRY_DEBUG=true
+      - JEWELRY_LOG_LEVEL=INFO
+    restart: unless-stopped
