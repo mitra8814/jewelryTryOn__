@@ -6,7 +6,7 @@
 
 ## ✨ What I Built
 
-A full-stack **virtual try-on** system with a **geometry-first pipeline**: MediaPipe detects hand/face/pose landmarks → proprietary algorithms compute precise placement geometry → AI model generates photorealistic results. The platform includes a luxury-themed web UI, REST API, catalog management, and Docker deployment.
+A full-stack **virtual try-on** system: MediaPipe detects hand/face/pose landmarks → AI model generates photorealistic results with jewelry naturally placed. The platform includes a luxury-themed web UI, REST API, catalog management, and Docker deployment.
 
 ---
 
@@ -20,15 +20,11 @@ User Photo + Jewelry Selection
    └────┬────┘
         │
    ┌────▼──────────┐
-   │ Geometry Engine│── Compute placement position, size, angle
-   └────┬──────────┘   (from real body landmark coordinates)
-        │
-   ┌────▼──────────┐
-   │ AI Refinement  │── AI model generates photorealistic output
+   │ AI Engine      │── Generate photorealistic try-on image
    └────┬──────────┘
         │
    ┌────▼────┐
-   │ Compositing│── Blend AI output onto original image
+   │ Compositing│── Blend result onto original image
    └─────────┘
 ```
 
@@ -75,11 +71,11 @@ jewelryTryOn__/
 
 ## 🔑 Key Technical Challenges Solved
 
-- **Multi-category placement** — Different geometry algorithms for rings (finger landmarks), necklaces (neck/jawline), earrings (earlobe approximation from face mesh), bracelets (wrist detection)
-- **Landmark-to-pixel mapping** — Converting normalized MediaPipe coordinates to precise pixel placement with ROI cropping and 4x upscaling for AI visibility
+- **Multi-category support** — Rings (finger landmarks), necklaces (neck/jawline), earrings (earlobe from face mesh), bracelets (wrist detection)
+- **Landmark-to-pixel mapping** — Converting normalized MediaPipe coordinates to pixel positions
 - **Background removal** — GrabCut + Otsu thresholding pipeline for jewelry image preprocessing
 - **Category-specific validation** — Verifying the correct body parts are visible before processing
-- **Alpha compositing** — Proper transparency handling for jewelry overlay with perspective matching
+- **Alpha compositing** — Proper transparency handling for jewelry overlay
 
 ---
 
@@ -88,9 +84,7 @@ jewelryTryOn__/
 | Step | Description |
 |------|-------------|
 | Body Detection | MediaPipe detects hand landmarks, face mesh, pose |
-| Geometry Computation | Calculate exact placement position, size, rotation angle |
-| ROI Extraction | Crop relevant region and upscale 4x for AI |
-| Jewelry Preparation | Resize with Lanczos, alpha-blend onto canvas |
+| Jewelry Preparation | Resize and prepare jewelry image |
 | AI Generation | Category-specific prompts for photorealistic output |
 | Compositing | Seamless blending of AI output onto original image |
 
